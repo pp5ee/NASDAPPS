@@ -1,0 +1,14 @@
+{
+  "name": "nebulas-to-solidity",
+  "version": "1.0.0",
+  "description": "Migrated from Nebulas to Ethereum Solidity",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.28.6"
+  }
+}
